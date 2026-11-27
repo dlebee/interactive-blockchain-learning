@@ -164,3 +164,15 @@
 .page-loading {
   min-height: 50vh;
 }
+
+.home-hero {
+  margin: 1.5rem 0 2rem;
+}
+
+.home-hero img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  border: 1px solid #3f3f46;
+}

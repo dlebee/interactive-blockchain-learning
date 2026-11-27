@@ -29,6 +29,16 @@ export function HomePage() {
         Learn how blockchains work through interactive explanations and hands on
         demos.
       </p>
+      <figure className="home-hero">
+        <a href="/blockchain-explained.svg" target="_blank" rel="noopener">
+          <img
+            src="/blockchain-explained.svg"
+            width={1200}
+            height={780}
+            alt="Infographic: blockchain whitepapers are full of jargon, so this course lets you poke a real chain instead. Editing one block breaks every later hash. The learning path goes from foundations, to the network and consensus, to getting transactions included, to Ethereum and the EVM. Every lesson combines a plain explanation, a hands-on demo and code that really runs."
+          />
+        </a>
+      </figure>
       <p>
         This is a free, self-paced course that explains blockchain technology from
         first principles. Instead of only reading about it, you build a chain of
