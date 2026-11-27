@@ -142,3 +142,25 @@
 .docs-table tbody tr:nth-child(even) {
   background: rgba(51, 65, 85, 0.15);
 }
+
+.home-lessons {
+  padding-left: 1.25rem;
+}
+
+.home-lessons li {
+  margin: 0.5rem 0;
+}
+
+.home-lessons .home-lessons li {
+  margin: 0.35rem 0;
+}
+
+.home-lesson-summary {
+  display: block;
+  color: var(--text-muted, #a1a1aa);
+  font-size: 0.9rem;
+}
+
+.page-loading {
+  min-height: 50vh;
+}

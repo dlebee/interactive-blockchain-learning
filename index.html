@@ -2,12 +2,22 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>interactive-blockchain-learning</title>
+    <meta name="theme-color" content="#18181b" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
+    <!-- Title, description, canonical, Open Graph and JSON-LD are filled per route by scripts/vite-plugin-seo.ts -->
+    <!--seo:head:start--><!--seo:head:end-->
+    <style>
+      .seo-fallback { max-width: 760px; margin: 0 auto; padding: 2rem 1rem; color: #e4e4e7; font-family: system-ui, sans-serif; }
+      .seo-fallback a { color: #f59e0b; }
+      .seo-fallback ol, .seo-fallback ul { padding-left: 1.25rem; }
+      .seo-fallback nav[aria-label='Breadcrumb'] ol { list-style: none; padding: 0; display: flex; gap: 0.5rem; font-size: 0.875rem; }
+    </style>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root"><!--seo:body:start--><!--seo:body:end--></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

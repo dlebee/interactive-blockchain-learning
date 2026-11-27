@@ -146,7 +146,7 @@ export function EIP1559Demo() {
                   borderRadius: 6,
                 }}
                 labelStyle={{ color: '#e2e8f0' }}
-                formatter={(value: number | undefined) => [`${value ?? 0} gwei`, 'Base fee']}
+                formatter={(value) => [`${value ?? 0} gwei`, 'Base fee']}
                 labelFormatter={(label) => `Block #${label}`}
               />
               <Line

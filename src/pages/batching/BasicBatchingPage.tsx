@@ -396,8 +396,8 @@ export function BasicBatchingPage() {
                         borderRadius: 6,
                       }}
                       labelStyle={{ color: '#e2e8f0' }}
-                      formatter={(value: number | undefined, name?: string) => [
-                        value != null ? value.toLocaleString() : 'n/a',
+                      formatter={(value, name) => [
+                        typeof value === 'number' ? value.toLocaleString() : 'n/a',
                         name === 'totalGas'
                           ? 'Total gas (cold)'
                           : name === 'totalGasWarm'
@@ -551,8 +551,8 @@ export function BasicBatchingPage() {
                           borderRadius: 6,
                         }}
                         labelStyle={{ color: '#e2e8f0' }}
-                        formatter={(value: number | undefined, name?: string) => [
-                          value != null ? value.toLocaleString() : 'n/a',
+                        formatter={(value, name) => [
+                          typeof value === 'number' ? value.toLocaleString() : 'n/a',
                           name === 'totalGasPrehashed'
                             ? 'Prehashed (cold)'
                             : name === 'totalGasPrehashedWarm'

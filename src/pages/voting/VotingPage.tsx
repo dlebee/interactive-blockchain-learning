@@ -452,8 +452,8 @@ export function VotingPage() {
                       fontSize: 13,
                     }}
                     labelStyle={{ color: '#e2e8f0', fontSize: 13 }}
-                    formatter={(value: number | undefined) => [
-                      value != null ? value.toLocaleString() : 'n/a',
+                    formatter={(value) => [
+                      typeof value === 'number' ? value.toLocaleString() : 'n/a',
                       'Gas',
                     ]}
                     labelFormatter={(label) => `Signers: ${label}`}
@@ -858,8 +858,8 @@ export function VotingPage() {
                     border: '1px solid rgba(148, 163, 184, 0.3)',
                     borderRadius: 6,
                   }}
-                  formatter={(value: number | undefined, name?: string) => [
-                    value != null ? `${value.toFixed(1)}s` : 'n/a',
+                  formatter={(value, name) => [
+                    typeof value === 'number' ? `${value.toFixed(1)}s` : 'n/a',
                     name === 'benchmarkedSec' ? 'Proving time (benchmarked)' : 'Proving time (extrapolated)',
                   ]}
                   labelFormatter={(label) => `Signers: ${label}`}

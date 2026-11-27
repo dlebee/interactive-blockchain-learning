@@ -1,4 +1,6 @@
 {
+  "cleanUrls": true,
+  "trailingSlash": false,
   "headers": [
     {
       "source": "/demos/:path*",
@@ -8,7 +10,20 @@
           "value": "text/plain; charset=utf-8"
         }
       ]
+    },
+    {
+      "source": "/assets/:path*",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
     }
+  ],
+  "redirects": [
+    { "source": "/advanced-topics", "destination": "/advanced-topics/merkle-trees", "permanent": true },
+    { "source": "/ethereum", "destination": "/ethereum/introduction", "permanent": true }
   ],
   "rewrites": [
     { "source": "/:path*", "destination": "/index.html" }
