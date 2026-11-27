@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom'
 import { navConfig, type NavItem } from '../../config/navigation'
 import { getRouteSeo } from '../../config/seo'
-import { HomeInfographic } from './HomeInfographic'
+import { CourseMap } from './CourseMap'
 
 function LessonList({ items }: { items: NavItem[] }) {
   return (
@@ -30,7 +30,7 @@ export function HomePage() {
         Learn how blockchains work through interactive explanations and hands on
         demos.
       </p>
-      <HomeInfographic />
+      <CourseMap />
       <p>
         This is a free, self-paced course that explains blockchain technology from
         first principles. Instead of only reading about it, you build a chain of

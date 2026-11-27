@@ -1,0 +1,160 @@
+.course-map {
+  --cm-surface: #1f1f23;
+  --cm-surface-2: #27272a;
+  --cm-border: #3f3f46;
+  --cm-text: #e4e4e7;
+  --cm-muted: #a1a1aa;
+  --cm-amber: #f59e0b;
+  --cm-sky: #38bdf8;
+  --cm-green: #4ade80;
+  --cm-violet: #a78bfa;
+  --cm-mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+
+  margin: 1.75rem 0 2rem;
+  padding: 1.25rem;
+  border: 1px solid var(--cm-border);
+  border-radius: 16px;
+  background:
+    radial-gradient(120% 70% at 0% 0%, rgba(245, 158, 11, 0.1), transparent 60%),
+    radial-gradient(90% 60% at 100% 0%, rgba(56, 189, 248, 0.1), transparent 60%),
+    var(--cm-surface);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+.course-map-head {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin-bottom: 0.75rem;
+}
+
+.course-map-eyebrow {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--cm-amber);
+  margin-bottom: 0.25rem;
+}
+
+.course-map-head strong {
+  font-size: clamp(1.4rem, 4vw, 1.9rem);
+  line-height: 1.2;
+}
+
+.course-map-grad {
+  background: linear-gradient(90deg, var(--cm-amber), var(--cm-sky));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.course-map-hint {
+  color: var(--cm-muted);
+  font-size: 0.85rem;
+  margin-top: 0.25rem;
+}
+
+.course-map-scroll {
+  overflow-x: auto;
+  margin: 0 -0.25rem;
+  padding: 0 0.25rem;
+}
+
+/* ---- the picture ---- */
+.cm { display: block; width: 100%; min-width: 620px; height: auto; font-family: 'DM Sans', system-ui, sans-serif; }
+.cm text { fill: var(--cm-text); }
+.cm .t { font-weight: 700; font-size: 15px; }
+.cm .s { font-size: 12.5px; }
+.cm .m { font-family: var(--cm-mono); font-size: 11px; }
+.cm .xs { font-size: 10.5px; fill: var(--cm-muted); }
+.cm .dim { fill: var(--cm-muted); }
+.cm .c { text-anchor: middle; }
+.cm .ink { fill: none; stroke: var(--cm-muted); stroke-width: 1.6; }
+.cm .card { fill: var(--cm-surface-2); stroke: var(--cm-border); }
+.cm .pool { fill: rgba(245, 158, 11, 0.08); stroke: rgba(245, 158, 11, 0.55); }
+.cm .tx { fill: var(--cm-surface); stroke: rgba(245, 158, 11, 0.45); }
+.cm .tx.hot { stroke: var(--cm-amber); fill: rgba(245, 158, 11, 0.16); }
+.cm .tx.cold { stroke-dasharray: 4 3; opacity: 0.55; }
+.cm .chain { fill: rgba(56, 189, 248, 0.04); stroke: rgba(56, 189, 248, 0.5); stroke-dasharray: 6 5; }
+.cm .block { fill: rgba(56, 189, 248, 0.14); stroke: var(--cm-sky); }
+.cm .block.fresh { stroke-dasharray: 5 4; animation: cm-mint 4s ease-in-out infinite; }
+.cm .chip { fill: var(--cm-surface-2); stroke: var(--cm-border); }
+.cm .evm { fill: rgba(167, 139, 250, 0.1); stroke: rgba(167, 139, 250, 0.6); }
+.cm .peer { fill: rgba(74, 222, 128, 0.18); stroke: var(--cm-green); stroke-width: 1.4; }
+.cm .tree { fill: none; stroke: var(--cm-green); stroke-width: 1.4; }
+.cm .node-dot { fill: rgba(74, 222, 128, 0.2); stroke: var(--cm-green); stroke-width: 1.4; }
+.cm .node-dot.root { fill: var(--cm-green); }
+.cm .leaf { fill: var(--cm-surface-2); stroke: var(--cm-green); stroke-width: 1.2; }
+.cm .arrow { fill: none; stroke: var(--cm-muted); stroke-width: 1.5; }
+.cm .head { fill: var(--cm-muted); }
+.cm .wire { fill: none; stroke: var(--cm-green); stroke-width: 1.6; stroke-dasharray: 4 6; animation: cm-flow 1s linear infinite; }
+
+.cm a { cursor: pointer; }
+.cm a rect, .cm a circle, .cm a path { transition: stroke 0.2s, stroke-width 0.2s; }
+.cm a:hover rect, .cm a:hover circle, .cm a:hover .tree,
+.cm a:focus-visible rect, .cm a:focus-visible circle { stroke: var(--cm-amber); stroke-width: 2.2; }
+.cm a:hover text, .cm a:focus-visible text { fill: var(--cm-amber); }
+.cm a:focus { outline: none; }
+
+@keyframes cm-flow { to { stroke-dashoffset: -10; } }
+@keyframes cm-mint { 0%, 15% { opacity: 0.3; } 35%, 75% { opacity: 1; } 95%, 100% { opacity: 0.3; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .cm .wire, .cm .block.fresh { animation: none; }
+}
+
+/* ---- the cards ---- */
+.cm-panels {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+}
+
+.cm-panel {
+  background: var(--cm-surface-2);
+  border: 1px solid var(--cm-border);
+  border-top: 3px solid var(--c);
+  border-radius: 10px;
+  padding: 0.8rem 0.9rem 0.9rem;
+}
+
+.cm-panel-head { display: flex; align-items: center; gap: 0.5rem; }
+.cm-panel h3 { margin: 0; font-size: 1rem; }
+.cm-icon { font-size: 1.1rem; line-height: 1; }
+
+.cm-num {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 1.4rem;
+  height: 1.4rem;
+  border-radius: 50%;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #18181b;
+  background: var(--c);
+}
+
+.cm-panel p { margin: 0.5rem 0 0.6rem; font-size: 0.85rem; color: var(--cm-muted); line-height: 1.45; }
+.cm-links { display: flex; flex-wrap: wrap; gap: 0.3rem; }
+
+.cm-links a {
+  font-size: 0.78rem;
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+  border: 1px solid var(--cm-border);
+  background: var(--cm-surface);
+  color: var(--cm-text);
+  text-decoration: none;
+}
+
+.cm-links a:hover,
+.cm-links a:focus-visible { border-color: var(--c); color: var(--c); }
+
+@media (max-width: 600px) {
+  .course-map { padding: 1rem 0.75rem; }
+  .course-map-hint::after { content: ' Swipe the picture sideways to see it all.'; }
+}
