@@ -1,6 +1,7 @@
 import { Suspense } from 'react'
 import { Outlet } from 'react-router-dom'
 import { Sidebar } from './Sidebar'
+import { CookieConsent } from '../CookieConsent'
 import './Layout.css'
 
 export function Layout() {
@@ -12,6 +13,7 @@ export function Layout() {
           <Outlet />
         </Suspense>
       </main>
+      <CookieConsent />
     </div>
   )
 }

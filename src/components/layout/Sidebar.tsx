@@ -2,6 +2,7 @@ import { NavLink, useLocation } from 'react-router-dom'
 import { useState, useEffect } from 'react'
 import { siteConfig } from '../../config/site'
 import { navConfig } from '../../config/navigation'
+import { openCookieSettings } from '../../lib/analytics'
 import './Sidebar.css'
 
 function GithubIcon() {
@@ -127,6 +128,16 @@ export function Sidebar() {
         <GithubIcon />
         <span>Repository</span>
       </a>
+      <button
+        type="button"
+        className="cookie-settings-link"
+        onClick={() => {
+          setMobileOpen(false)
+          openCookieSettings()
+        }}
+      >
+        Cookie settings
+      </button>
     </nav>
   )
 

@@ -152,6 +152,23 @@
   height: 20px;
 }
 
+.cookie-settings-link {
+  align-self: flex-start;
+  margin: 0 1rem 1rem 2.5rem;
+  padding: 0;
+  background: none;
+  border: none;
+  font: inherit;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  cursor: pointer;
+}
+
+.cookie-settings-link:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
 /* Mobile */
 @media (max-width: 768px) {
   .hamburger-btn {
